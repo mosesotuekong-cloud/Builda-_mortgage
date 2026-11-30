@@ -144,6 +144,8 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--ds-nav-height) + 
 .lp-principles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--ds-space-8) var(--ds-space-6); }
 .lp-principle { display: grid; gap: var(--ds-space-2); align-content: start; padding-left: var(--ds-space-4); border-left: 2px solid var(--ds-accent); }
 .lp-principle p { font-size: var(--ds-text-sm); color: var(--ds-text-muted); }
+.lp-privacy { margin-top: var(--ds-space-10); padding: var(--ds-space-6); background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-radius-md, 8px); display: grid; gap: var(--ds-space-3); max-width: 68rem; }
+.lp-privacy ul { margin: 0; padding-left: 1.2em; display: grid; gap: var(--ds-space-2); font-size: var(--ds-text-sm); color: var(--ds-text-muted); }
 
 /* ---------- H. final CTA */
 .lp-cta { padding-block: clamp(4rem, 3rem + 4vw, 6.5rem); background: var(--ds-brand-surface); color: #E9EEF4; }
