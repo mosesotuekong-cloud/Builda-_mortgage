@@ -25,7 +25,11 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--ds-nav-height) + 
 .lp-hero__copy { display: grid; gap: var(--ds-space-6); }
 .lp-hero__copy .ds-display { max-width: 16ch; }
 .lp-hero__copy .ds-eyebrow { color: var(--ds-pop); font-weight: 700; font-size: clamp(0.95rem, 0.85rem + 0.3vw, 1.1rem); letter-spacing: 0.08em; }
-.lp-hero__note { font-size: var(--ds-text-sm); color: var(--ds-text-muted); max-width: 52ch; }
+.lp-hero__trust { display: flex; align-items: flex-start; gap: var(--ds-space-3); max-width: 36rem; margin: 0; padding: var(--ds-space-3) var(--ds-space-4);
+  background: var(--ds-surface); border: 1px solid var(--ds-border); border-radius: var(--ds-radius-md, 8px); font-size: var(--ds-text-sm); color: var(--ds-text-muted); line-height: 1.5; }
+.lp-hero__lock { flex-shrink: 0; }
+.lp-hero__trust a { color: var(--ds-pop); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.lp-hero__trust a:hover { text-decoration: underline; }
 
 /* the third colour: the headline's last words, with an underline that draws itself once */
 .lp-pop { color: var(--ds-pop); background-image: linear-gradient(color-mix(in srgb, var(--ds-pop) 32%, transparent), color-mix(in srgb, var(--ds-pop) 32%, transparent));
