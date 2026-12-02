@@ -100,3 +100,12 @@ document.documentElement.classList.add('ds-js');
   } else { visible = true; resume(); }
 })();
 // The "Sign in" link is shown by the server only when a sign-in flow exists (see src/http/app.ts).
+
+// The data protection notice is folded away; links to it (footer, hero) open it.
+(() => {
+  const notice = document.getElementById('data-protection');
+  if (!notice) return;
+  const open = () => { if (location.hash === '#data-protection') notice.open = true; };
+  addEventListener('hashchange', open);
+  open();
+})();
